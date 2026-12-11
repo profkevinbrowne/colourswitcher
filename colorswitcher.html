@@ -9,7 +9,7 @@
     <button id="white">White</button>
     <button id="black">Black</button>
     <button id="random">Random</button>
-    
+
     <script>
 
         function switchToBlack()
@@ -25,17 +25,18 @@
         function switchToWhite()
         {
             let body_element = document.getElementById("body_element");
-            body_element.style = "background-color:white";            
+            body_element.style = "background-color:white";
         }
 
         let white = document.getElementById("white");
-        white.addEventListener("click", switchToWhite );
+        white.addEventListener("click", switchToWhite);
+
 
         function switchToRandom()
         {
             let body_element = document.getElementById("body_element");
-            let random_color = Math.floor(Math.random() * 5);
-            
+            let random_color = Math.floor(Math.random() * 6);
+
             if (random_color == 0)
             {
                 body_element.style = "background-color:red";
@@ -50,11 +51,15 @@
             }
             else if (random_color == 3)
             {
-                body_element.style = "background-color:orange";
+                body_element.style = "background-color:red";
             }
             else if (random_color == 4)
             {
                 body_element.style = "background-color:purple";
+            }
+            else if (random_color == 5)
+            {
+                body_element.style = "background-color:orange";
             }
 
         }
@@ -65,3 +70,4 @@
     </script>
 </body>
 </html>
+
